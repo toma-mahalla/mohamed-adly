@@ -398,6 +398,12 @@
     background:rgba(213,144,79,.10);
   }
 
+  a.tag{ display:inline-block; text-decoration:none; }
+  a.tag:hover, a.tag:focus-visible{
+    border-color:var(--accent-line); color:var(--ink);
+    background:rgba(213,144,79,.10);
+  }
+
   /* ── about ───────────────────────────────────────────── */
   .about-grid{
     display:grid;
@@ -582,6 +588,7 @@
   <a class="brand" href="#top">MA<span>.</span></a>
   <nav class="nav-links" aria-label="Sections">
     <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -718,11 +725,49 @@
     </div>
   </section>
 
+  <!-- ── PROJECTS ─────────────────────────────────────── -->
+  <section class="sec" id="projects">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">02</span>
+        <h2 class="sec-title">Projects</h2>
+      </div>
+
+      <div class="grid">
+
+        <article class="card reveal" style="--d:0ms">
+          <div class="card-top">
+            <span class="card-idx">01</span>
+            <span class="card-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M10 21v-6h4v6"/></svg>
+            </span>
+          </div>
+          <h3>Hadanty</h3>
+          <p>Nursery app for Egyptian nurseries: attendance with the child's photo, his day sent to his mum on WhatsApp, and a clear list of who has paid.</p>
+          <div class="tags"><a class="tag" href="https://hadanty.github.io/app/" target="_blank" rel="noopener">Open the app ↗</a></div>
+        </article>
+
+        <article class="card reveal" style="--d:70ms">
+          <div class="card-top">
+            <span class="card-idx">02</span>
+            <span class="card-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3.4 3.2 14.6 0 18M12 3c-3.2 3.4-3.2 14.6 0 18"/></svg>
+            </span>
+          </div>
+          <h3>Toma</h3>
+          <p>Restaurant site for Toma koshary in Mahalla: the full menu, delivery and pickup, written in Arabic and built to open fast on a phone.</p>
+          <div class="tags"><a class="tag" href="https://toma-mahalla.github.io/" target="_blank" rel="noopener">Open the site ↗</a></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
   <!-- ── ABOUT ────────────────────────────────────────── -->
   <section class="sec" id="about">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">02</span>
+        <span class="sec-num">03</span>
         <h2 class="sec-title">About</h2>
       </div>
 
@@ -750,20 +795,6 @@
               <span>Qena, Egypt</span>
             </div>
           </div>
-
-          <div class="edu-card" style="margin-top:1rem">
-            <span class="edu-label">Work</span>
-            <div class="contact-list">
-              <a class="contact-row" href="https://hadanty.github.io/app/" target="_blank" rel="noopener">
-                <b>Hadanty</b>
-                <i>Nursery app ↗</i>
-              </a>
-              <a class="contact-row" href="https://toma-mahalla.github.io/" target="_blank" rel="noopener">
-                <b>Toma</b>
-                <i>Website ↗</i>
-              </a>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -773,7 +804,7 @@
   <section class="sec contact" id="contact">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">03</span>
+        <span class="sec-num">04</span>
         <h2 class="sec-title">Contact</h2>
       </div>
 
